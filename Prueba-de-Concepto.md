@@ -3,7 +3,7 @@
 ## Entrar a sala como invitado
 
 ### Descripcion
-Un miembro de un equipo puede entrar a una sala ya existente, con conocimiento previo de su respectivo ID.
+Un invitado entra a una aula 
 ### Implementacion
 ![](https://cdn.discordapp.com/attachments/828784442293485578/884618070772056094/arquitectura.png)
 ### Frontend
