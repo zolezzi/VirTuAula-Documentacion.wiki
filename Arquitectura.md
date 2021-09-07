@@ -1,3 +1,3 @@
 Arquitectura
 
-#Diagrama
+# Diagrama
