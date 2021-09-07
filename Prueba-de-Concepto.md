@@ -11,7 +11,7 @@ Un invitado pueder ver las aulas, ingresas y realizar una tarea
 
 ### Frontend
 El usuario se encontrará con una vista de aulas disponibles y podrá ingresar a una y completar una tarea.
-* GuestClassroomService: Este hará un llamado HTTP GET al servidor de backend al path ´/api/classrooms/´, y traerá todo las aulas disponibles.
+* GuestClassroomService: Este hará un llamado HTTP GET al servidor de backend al path ```/api/classrooms/```, y traerá todo las aulas disponibles.
 * GuestClassService: Luego hace un llamado HTTP POST al servidor de backend al path /api/classes/{classroomId}/, enviando la tarea correspondiente para dicha aula.
 * Una vez realizado estas peticiones se actualiza la barra de progreso del alumno.
 
