@@ -2,10 +2,10 @@
 
 ## Entrar a sala como invitado
 
-## Descripcion
+### Descripcion
 
-## Implementacion
+### Implementacion
 
-## Frontend
+### Frontend
 
-## Backend
+### Backend
