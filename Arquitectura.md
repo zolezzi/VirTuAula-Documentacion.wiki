@@ -1,3 +1,6 @@
-Arquitectura
 
 # Diagrama
+
+# Backend
+
+# Frontend
