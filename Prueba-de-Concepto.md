@@ -9,7 +9,7 @@
 ## Entrar a sala como invitado
 
 ### Descripcion
-Un invitado pueder ver las aulas, ingresas y realizar una tarea
+Un invitado puede ver las aulas, ingresar y realizar una tarea.
 
 ### Implementacion
 ![](https://cdn.discordapp.com/attachments/828784442293485578/886244987124207636/arquitectura.png)
