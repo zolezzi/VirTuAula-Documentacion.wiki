@@ -17,9 +17,9 @@ Un invitado puede ver las aulas, ingresar y realizar una tarea.
 ### Frontend
 El usuario se encontrará con una vista de aulas disponibles y podrá ingresar a una y completar una tarea.
 * **GuestClassroomService**: Este hará un llamado HTTP GET al servidor de backend al path ```/api/classrooms/```, y traerá todo las aulas disponibles.
-* **GuestLessonService**: Luego hace un llamado HTTP POST al servidor de backend al path ```/api/lessons/{classroomId}/```, enviando la tarea correspondiente para dicha aula.
+* **GuestLessonService**: Luego hace un llamado HTTP POST al servidor de backend al path ```/api/lessons/{classroomId}/{lessonId}```, enviando la tarea correspondiente para dicha aula.
 * Una vez realizado estas peticiones se actualiza la barra de progreso del alumno.
 
 ### Backend
 * **GuestClassroomRestController**: Esta clase está encargada de retornar los llamados al path ```/api/classrooms/```, Devolviendo todas las **GuestClassroom** disponibles para Guest.
-* **GuestLessonRestController**: Esta clase está encargada de escuchar los llamados a todos los métodos dentro del path ```/api/lessons/{classroomId}/```, Luego, le pedirá a ese objeto que se transforme a uno de dominio, **GuestLesson**. El cual actualizará el progreso de la lección para esa aula.
+* **GuestLessonRestController**: Esta clase está encargada de escuchar los llamados a todos los métodos dentro del path ```/api/lessons/{classroomId}/{lessonId}```, Luego, le pedirá a ese objeto que se transforme a uno de dominio, **GuestLesson**. El cual actualizará el progreso de la lección para esa aula.
