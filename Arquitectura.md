@@ -1,6 +1,6 @@
 
 # Diagrama
-![](https://cdn.discordapp.com/attachments/828784442293485578/884618070772056094/arquitectura.png)
+![](https://cdn.discordapp.com/attachments/828784442293485578/886244987124207636/arquitectura.png)
 
 # Backend
 En el Backend se utiliza el modelo de Arquitectura SOA orientado a servicios, debido a la prolijidad, constancia y desacoplamiento que nos facilita y garantiza. Las tecnologias aplicadas son:
