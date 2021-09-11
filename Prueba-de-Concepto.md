@@ -22,4 +22,4 @@ El usuario se encontrará con una vista de aulas disponibles y podrá ingresar a
 
 ### Backend
 * **GuestClassroomRestController**: Esta clase está encargada de retornar los llamados al path ```/api/classrooms/```, Devolviendo todas las **GuestClassroom** disponibles para Guest.
-* **GuestLessonRestController**: Esta clase está encargada de escuchar los llamados a todos los métodos dentro del path ```/api/lessons/{classroomId}/```, Luego, le pedirá a ese objeto que se transforme a uno de dominio, **GuestClass**. El cual actualizará el progreso de la lección para esa aula.
+* **GuestLessonRestController**: Esta clase está encargada de escuchar los llamados a todos los métodos dentro del path ```/api/lessons/{classroomId}/```, Luego, le pedirá a ese objeto que se transforme a uno de dominio, **GuestLesson**. El cual actualizará el progreso de la lección para esa aula.
