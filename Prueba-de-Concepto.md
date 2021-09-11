@@ -7,7 +7,7 @@
 Un invitado pueder ver las aulas, ingresas y realizar una tarea
 
 ### Implementacion
-![](https://discord.com/channels/@me/828784442293485578/886244989330423818)
+![](https://cdn.discordapp.com/attachments/828784442293485578/886244987124207636/arquitectura.png)
 
 ### Frontend
 El usuario se encontrará con una vista de aulas disponibles y podrá ingresar a una y completar una tarea.
