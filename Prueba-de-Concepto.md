@@ -1,6 +1,11 @@
 # Diagrama de Caso de Uso
 ![](https://cdn.discordapp.com/attachments/828784442293485578/884618293871267901/casos-de-uso.png)
 
+* El invitado ingresa a la home y puede ver todas las aulas existentes.
+* El invitado selecciona un aula e ingresa a la misma para ver las tareas disponibles
+* El invitado realiza una tarea de un aula
+* El invitado ve el progreso que tuvo al realizar la tarea de esa aula
+
 ## Entrar a sala como invitado
 
 ### Descripcion
