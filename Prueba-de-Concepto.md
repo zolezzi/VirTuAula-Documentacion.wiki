@@ -15,11 +15,13 @@ Un invitado puede ver las aulas, ingresar y realizar una tarea.
 ![](https://cdn.discordapp.com/attachments/857713768498855938/890406326172274708/arquitectura.png)
 
 ### Frontend
-El usuario se encontrará con una vista de aulas disponibles y podrá ingresar a una y completar una tarea.
+El usuario se encontrará con una vista de aulas disponibles y podrá ingresar a una, luego a una lección, ver y completar una tarea.
 * **ClassroomService**: Este hará un llamado HTTP GET al servidor de backend al path ```/api/classrooms/```, y traerá todo las aulas disponibles.
-* **LessonService**: Luego hace un llamado HTTP POST al servidor de backend al path ```/api/lessons/{classroomId}/{lessonId}```, enviando la tarea correspondiente para dicha aula.
-* Una vez realizado estas peticiones se actualiza la barra de progreso del alumno.
+* **LessonService**: Luego hace un llamado HTTP GET al servidor de backend al path ```/api/lessons/{classroomId}```, y traerá todas las lessons de esa aula.
+* **TaskService**: Luego hace un llamado HTTP GET al servidor de backend al path ```/api/tasks/{lessonId}```, y traerá todas las tasks correspondientes a una lessson.
+Para resolver una tarea la conexión se lleva a cabo por medio del **LessonService** el cual hace un llamado HTTP POST al servidor de backend al path ```/api/lessons/{classroomId}/{lessonId}``` el cual contendrá en el body al listado de tasks con sus respuestas para que el backend se encargue de persistirlo y actualizar el progreso del alumno.
 
 ### Backend
 * **ClassroomRestController**: Esta clase está encargada de retornar los llamados al path ```/api/classrooms/```, Devolviendo todas las **Classroom** disponibles para Guest.
-* **LessonRestController**: Esta clase está encargada de escuchar los llamados a todos los métodos dentro del path ```/api/lessons/{classroomId}/{lessonId}```, Luego, le pedirá a ese objeto que se transforme a uno de dominio, **Lesson**. El cual actualizará el progreso de la lección para esa aula.
+* **LessonRestController**: Esta clase está encargada de escuchar los llamados a todos los GET y POST dentro del path ```/api/lessons/{classroomId}```. Además es quién expondrá el endpoint ```/api/lessons/{classroomId}/{lessonId}``` para completar las tasks.
+* **TaskRestControler**: Esta clase está encargada de escuchar los llamados al path ```/api/tasks/{lessonId}``` que devolverán todas las tasks correspondientes a una lesson.
