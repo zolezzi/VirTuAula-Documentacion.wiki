@@ -9,6 +9,8 @@ En el Backend se utiliza el modelo de Arquitectura SOA orientado a servicios, de
 * Spring Boot: como framework principal.
 * JDBC: como herramienta de comunicacion con la base de datos.
 * JUnit: como herramienta de testing unitario.
+* Swagger: Documentación de API.
+* JWT: como herramienta de autenticacion.
 
 # Frontend
 En el Frontend se desarrolla con una arquitectura basada en el patron MVC:
