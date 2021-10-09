@@ -1,12 +1,19 @@
 # Diagrama de Caso de Uso
-![](https://media.discordapp.net/attachments/828784442293485578/895899955082977280/caso-de-uso.png?width=983&height=473)
+![](https://media.discordapp.net/attachments/828784442293485578/896280265675145236/caso-de-uso-2.png?width=1023&height=473)
 
-* El usuario se logea con username y password
+### Con el tipo de cuenta STUDENT
+* El usuario se loguea con username y password
 * El usuario ingresa a la home y puede ver todas las aulas existentes.
 * El usuario selecciona un aula e ingresa a la misma para ver las lecciones disponibles.
 * El usuario selecciona una leccion e ingresa a la misma para ver las tareas disponibles.
 * El usuario realiza una tarea de una lección.
 * El usuario ve el progreso que tuvo al realizar la tarea y la nota de evaluación de esa tarea.
+
+### Con el tipo de cuenta TEACHER
+* El usuario se loguea con username y password
+* El usuario ingresa a la home y puede ver todas las aulas existentes.
+* El usuario selecciona un aula e ingresa a la misma para ver las lecciones disponibles, agregar nuevas lecciones.
+* El usuario selecciona una leccion e ingresa a la misma para ver las tareas disponibles, agregar nuevas tareas.
 
 ## Entrar a sala como usuario registrado
 
@@ -21,7 +28,8 @@ El usuario se encontrará con un login donde solicita username y password al ing
 * **UserService**: Este hará un llamado HTTP GET al servidor de backend al path ```/login/```, y traerá todo la información del usuario disponible.
 * **ClassroomService**: Este hará un llamado HTTP GET al servidor de backend al path ```/api/classrooms/{accountId}```, y traerá todo las aulas disponibles.
 * **LessonService**: Luego hace un llamado HTTP GET al servidor de backend al path ```/api/lessons/{classroomId}```, y traerá todas las lessons de esa aula.
-* **TaskService**: Luego hace un llamado HTTP GET al servidor de backend al path ```/api/tasks/{lessonId}```, y traerá todas las tasks correspondientes a una lessson.
+* **TaskService**: Luego hace un llamado HTTP GET al servidor de backend al path ```/api/tasks/{lessonId}```, y traerá todas las tasks correspondientes a una lessson con información limitada para un STUDENT.
+* **TaskService**: Luego hace un llamado HTTP GET al servidor de backend al path ```/api/tasks/{lessonId}/{accountId}```, y traerá todas las tasks correspondientes a una lessson con la informacion disponible para el tipo de cuenta de TEACHER.
 * Para resolver una tarea la conexión se lleva a cabo por medio del **LessonService** el cual hace un llamado HTTP POST al servidor de backend al path ```/api/lessons/{classroomId}/{lessonId}``` el cual contendrá en el body al listado de tasks con sus respuestas para que el backend se encargue de persistirlo y actualizar el progreso del alumno.
 
 ### Backend
