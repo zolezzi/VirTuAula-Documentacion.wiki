@@ -1,5 +1,6 @@
 # Diagrama de Caso de Uso
-![](https://media.discordapp.net/attachments/828784442293485578/896280265675145236/caso-de-uso-2.png?width=1023&height=473)
+## Diagrama STUDENT
+![](https://media.discordapp.net/attachments/828784442293485578/896450699934715945/caso-de-uso-student.drawio.png)
 
 ### Con el tipo de cuenta STUDENT
 * El usuario se loguea con username y password
@@ -8,6 +9,9 @@
 * El usuario selecciona una leccion e ingresa a la misma para ver las tareas disponibles.
 * El usuario realiza una tarea de una lección.
 * El usuario ve el progreso que tuvo al realizar la tarea y la nota de evaluación de esa tarea.
+
+## Diagrama STUDENT
+![](https://media.discordapp.net/attachments/828784442293485578/896450744062996510/caso-de-uso-teacher-do.2.drawio.png?width=768&height=473)
 
 ### Con el tipo de cuenta TEACHER
 * El usuario se loguea con username y password
