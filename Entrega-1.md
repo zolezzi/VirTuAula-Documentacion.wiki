@@ -25,7 +25,7 @@
 Un usuario puede ver las aulas, lecciones, tareas, ingresar y realizar una tarea.
 
 ### Implementacion
-![](https://media.discordapp.net/attachments/828784442293485578/895850346545578004/arquitectura.png?width=788&height=473)
+![](https://media.discordapp.net/attachments/828784442293485578/896492294025392208/arquitectura-Entrega_1.png?width=768&height=473)
 
 ### Frontend
 El usuario se encontrará con un login donde solicita username y password al ingresar verá la vista de aulas disponibles y podrá ingresar a una, luego a una lección, ver y completar una tarea.
