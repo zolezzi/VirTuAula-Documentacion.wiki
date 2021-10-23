@@ -1,6 +1,6 @@
 # Diagrama de Caso de Uso
 ## Diagrama STUDENT
-![](https://media.discordapp.net/attachments/828784442293485578/896450699934715945/caso-de-uso-student.drawio.png)
+![](https://cdn.discordapp.com/attachments/857713768498855938/901338552418308136/caso-de-uso-student.png)
 
 ### Con el tipo de cuenta STUDENT
 * El usuario se loguea con username y password
@@ -11,7 +11,7 @@
 * El usuario ve el progreso que tuvo al realizar la tarea y la nota de evaluación de esa tarea.
 
 ## Diagrama TEACHER
-![](https://media.discordapp.net/attachments/828784442293485578/896450744062996510/caso-de-uso-teacher-do.2.drawio.png?width=768&height=473)
+![](https://cdn.discordapp.com/attachments/857713768498855938/901338564426629120/caso-de-uso-teacher.png)
 
 ### Con el tipo de cuenta TEACHER
 * El usuario se loguea con username y password
