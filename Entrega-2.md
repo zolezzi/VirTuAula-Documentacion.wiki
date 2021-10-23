@@ -28,17 +28,11 @@ Un usuario puede ver las aulas, lecciones, tareas, ingresar y realizar una tarea
 ![](https://cdn.discordapp.com/attachments/857713768498855938/901333037042786364/unknown.png)
 
 ### Frontend
-El usuario se encontrará con un login donde solicita username y password al ingresar verá la vista de aulas disponibles y podrá ingresar a una, luego a una lección, ver y completar una tarea.
-* **UserService**: Este hará un llamado HTTP GET al servidor de backend al path ```/login/```, y traerá todo la información del usuario disponible.
-* **ClassroomService**: Este hará un llamado HTTP GET al servidor de backend al path ```/api/classrooms/{accountId}```, y traerá todo las aulas disponibles.
-* **LessonService**: Luego hace un llamado HTTP GET al servidor de backend al path ```/api/lessons/{classroomId}```, y traerá todas las lessons de esa aula.
-* **TaskService**: Luego hace un llamado HTTP GET al servidor de backend al path ```/api/tasks/{lessonId}```, y traerá todas las tasks correspondientes a una lessson con información limitada para un STUDENT.
-* **TaskService**: Luego hace un llamado HTTP GET al servidor de backend al path ```/api/tasks/{lessonId}/{accountId}```, y traerá todas las tasks correspondientes a una lessson con la informacion disponible para el tipo de cuenta de TEACHER.
-* Para resolver una tarea la conexión se lleva a cabo por medio del **LessonService** el cual hace un llamado HTTP POST al servidor de backend al path ```/api/lessons/{classroomId}/{lessonId}``` el cual contendrá en el body al listado de tasks con sus respuestas para que el backend se encargue de persistirlo y actualizar el progreso del alumno.
+El usuario con cuenta TEACHER, luego de loguearse tendrá la posibilidad de crear una classroom:
+* **ClassroomService**: Este hará un llamado HTTP POST al servidor de backend al path ```/api/classrooms/create/{accountId}```, y en el body se enviará la classroom que se quiere agregar, con un nombre y una descripción.
+* **ClassroomService**: Este hará un llamado HTTP GET al servidor de backend al path ```/api/classrooms/{accountId}```, y traerá todo las aulas disponibles. Incluida la clase que acabamos de crear.
 
 ### Backend
-* **UserRestController**: Esta clase está encargada de retornar los llamados al path ```/login/```, Devolviendo todas las **User** token y la información del usuario logeado.
-* **ClassroomRestController**: Esta clase está encargada de retornar los llamados al path ```/api/classrooms/```, Devolviendo todas las **Classroom** disponibles para el usuario.
-* **LessonRestController**: Esta clase está encargada de escuchar los llamados a todos los GET y POST dentro del path ```/api/lessons/{classroomId}```. Además es quién expondrá el endpoint ```/api/lessons/{classroomId}/{lessonId}``` para completar las tasks.
-* **TaskRestControler**: Esta clase está encargada de escuchar los llamados al path ```/api/tasks/{lessonId}``` que devolverán todas las tasks correspondientes a una lesson.
-
+* **ClassroomRestController**: Esta clase está encargada de retornar los llamados al path ```/api/classrooms/create/{accountId}```, Permitiendo la creación de una classroom, la cual llegara en el body del request POST.
+* **AccountService**: Esta clase está encargada buscar al Teacher con ese accountId.
+* **ClassroomService**: Esta clase está encargada crear la classroom, asociarle el Teacher al cual pertenece el accountId, para que luego solo aparezcan las classrooms correspondientes para ese teacher.
