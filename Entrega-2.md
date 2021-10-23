@@ -9,6 +9,7 @@
 * El usuario selecciona una leccion e ingresa a la misma para ver las tareas disponibles.
 * El usuario realiza una tarea de una lección.
 * El usuario ve el progreso que tuvo al realizar la tarea y la nota de evaluación de esa tarea.
+* El usuario gana experiencia al resolver una tarea.
 
 ## Diagrama TEACHER
 ![](https://cdn.discordapp.com/attachments/857713768498855938/901338564426629120/caso-de-uso-teacher.png)
@@ -18,6 +19,8 @@
 * El usuario ingresa a la home y puede ver todas las aulas existentes.
 * El usuario selecciona un aula e ingresa a la misma para ver las lecciones disponibles, agregar nuevas lecciones.
 * El usuario selecciona una leccion e ingresa a la misma para ver las tareas disponibles, agregar nuevas tareas.
+* El usuario crea una classroom con nombre y descripcion solo para sus alumnos y si mismo
+* El usuario puede crear una cuenta al loguearse por primera vez.
 
 ## Entrar a sala como usuario registrado
 
