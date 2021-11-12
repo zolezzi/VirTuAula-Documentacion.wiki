@@ -1,15 +1,14 @@
 # Diagrama de Caso de Uso
 ## Diagrama PLAYER
-![](https://cdn.discordapp.com/attachments/857713768498855938/901338552418308136/caso-de-uso-student.png)
+![](https://media.discordapp.net/attachments/908789372759978018/908796397116063774/user-story-player.png)
 
 ### Con el tipo de cuenta PLAYER
-* El usuario se loguea con username y password
-* El usuario ingresa a la home y puede ver todas las partidas existentes.
-* El usuario selecciona una partida e ingresa a la misma para ver las campañas disponibles.
-* El usuario selecciona una campaña e ingresa a la misma para ver las misiones disponibles.
-* El usuario realiza una misión de una campaña.
-* El usuario ve el progreso que tuvo al realizar la misión y el puntaje de esa misión.
-* El usuario gana experiencia al resolver una misión.
+* El usuario ya logueado.
+* El usuario el usuario completa una missión.
+* El usuario gana experiencia.
+* El usuario sube de nivel.
+* El usuario obtiene un nuevo beneficio.
+* El usuario ve que aumentó su progreso y el nuevo nivel
 
 ## Diagrama LEADER
 ![](https://media.discordapp.net/attachments/908789372759978018/908790650122690570/user-story-teacher.png?width=743&height=473)
