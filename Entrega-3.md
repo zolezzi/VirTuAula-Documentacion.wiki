@@ -12,17 +12,17 @@
 * El usuario gana experiencia al resolver una misión.
 
 ## Diagrama LEADER
-![](https://cdn.discordapp.com/attachments/857713768498855938/901338564426629120/caso-de-uso-teacher.png)
+![](https://media.discordapp.net/attachments/908789372759978018/908790650122690570/user-story-teacher.png?width=743&height=473)
 
 ### Con el tipo de cuenta LEADER
-* El usuario se loguea con username y password
-* El usuario ingresa a la home y puede ver todas las partidas existentes.
-* El usuario selecciona una partida e ingresa a la misma para ver las campañas disponibles, agregar nuevas campañas.
-* El usuario selecciona una campaña e ingresa a la misma para ver las misiones disponibles, agregar nuevas misiones.
-* El usuario crea una partida con nombre y descripcion solo para sus jugadores y si mismo
-* El usuario puede crear una cuenta al loguearse por primera vez.
+* El usuario ya ingresado
+* El usuario ingresa a la sección de jugadores.
+* El usuario hace click para cargar archivo con información de los nuevos jugadores
+* El usuario ve preview de carga de los datos de los jugadores
+* El usuario enviará la información para agregar los nuevos jugadores.
+* El usuario verá mensaje de carga de jugadores completa.
 
-## Entrar a sala como usuario registrado
+## Carga de nuevos jugadores.
 
 ### Descripcion
 Un usuario puede ver las partidas, campañas, misiones, ingresar y realizar una misión.
