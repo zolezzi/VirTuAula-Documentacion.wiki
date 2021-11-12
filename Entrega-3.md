@@ -27,7 +27,7 @@
 Un usuario puede ver las partidas, campañas, misiones, ingresar y realizar una misión.
 
 ### Implementacion
-![](https://media.discordapp.net/attachments/908789372759978018/908824582268547222/arquitectura-diagram-user-story-insert-players.png?width=755&height=473)
+![](https://media.discordapp.net/attachments/908789372759978018/908826246698401822/arquitectura-diagram-user-story-insert-players-Entrega_3.drawio.png?width=812&height=473)
 
 ### Frontend
 El usuario con cuenta LEADER, luego de loguearse tendrá la posibilidad de agregar nuevos players:
