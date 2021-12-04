@@ -1,27 +1,25 @@
 # Diagrama de Caso de Uso
+## Diagrama INVITADO
+![](https://cdn.discordapp.com/attachments/857713768498855938/916604199238795295/casos-de-uso-Invitado.png?width=743&height=473)
+
+### Con el tipo de cuenta INVITADO
+* Puede visualizar una vista publica con información de la página.
+
 ## Diagrama PLAYER
-![](https://media.discordapp.net/attachments/908789372759978018/908796397116063774/user-story-player.png)
+![](https://cdn.discordapp.com/attachments/857713768498855938/916604199440113694/casos-de-uso-Player.png?width=743&height=473)
 
 ### Con el tipo de cuenta PLAYER
-* El usuario ya logueado.
-* El usuario el usuario completa una missión.
-* El usuario gana experiencia.
-* El usuario sube de nivel.
-* El usuario obtiene un nuevo beneficio.
-* El usuario ve que aumentó su progreso y el nuevo nivel
+* Puede rehacer una mission con baja calificación
+* Puede Visualizar Beneficios
+* Puede visualizar Recompensas
 
 ## Diagrama LEADER
-![](https://media.discordapp.net/attachments/908789372759978018/908790650122690570/user-story-teacher.png?width=743&height=473)
+![](https://cdn.discordapp.com/attachments/857713768498855938/916604199637250058/casos-de-uso-Leader.png?width=743&height=473)
 
 ### Con el tipo de cuenta LEADER
-* El usuario ya ingresado
-* El usuario ingresa a la sección de jugadores.
-* El usuario hace click para cargar archivo con información de los nuevos jugadores
-* El usuario ve preview de carga de los datos de los jugadores
-* El usuario enviará la información para agregar los nuevos jugadores.
-* El usuario verá mensaje de carga de jugadores completa.
+* Puede corregir una mission.
 
-## Carga de nuevos jugadores.
+## Corrección de mission
 
 ### Descripcion
 Un usuario puede ver las partidas, campañas, misiones, ingresar y realizar una misión.
