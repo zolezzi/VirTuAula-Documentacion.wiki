@@ -19,19 +19,18 @@
 ### Con el tipo de cuenta LEADER
 * Puede corregir una mission.
 
-## Corrección de mission
+## Vista de Teams
 
 ### Descripcion
 Un usuario puede ver las partidas, campañas, misiones, ingresar y realizar una misión.
 
 ### Implementacion
-![](https://media.discordapp.net/attachments/908789372759978018/908826246698401822/arquitectura-diagram-user-story-insert-players-Entrega_3.drawio.png?width=812&height=473)
+![](https://cdn.discordapp.com/attachments/857713768498855938/916605938662780928/arquitectura-Entrega_4.png?width=812&height=473)
 
 ### Frontend
-El usuario con cuenta LEADER, luego de loguearse tendrá la posibilidad de agregar nuevos players:
-* **AccountService**: Este hará un llamado HTTP POST al servidor de backend al path ```/api/account/upload-file-players/{accountId}```, y en el body se enviará el MultipartFile con la data de players que se quiere agregar, con un nombre, apellido, email, DNI.
-
+El usuario con cuenta LEADER, luego de loguearse tendrá la posibilidad de ver los Teams que le pertenecen:
+* **TeamsService**: Este hará un llamado HTTP GET al servidor de backend al path ```/api/teams/{accountId}```, el servicio respondera con el listado de teams para ese Leader.
 ### Backend
-* **AccountRestController**: Esta clase está encargada de retornar los llamados al path ```/api/account/upload-file-players/{accountId}```, Permitiendo la creación de una lista de jugadores (players), la cual llegará en el body del request POST con un formato de MultipartFile .
-* **AccountService**: Esta clase está encargada buscar al Leader con ese accountId.
-* **AccountService**: Esta clase está encargada crear cada cuenta si es validad o no fue creada anteriormente, luego asociarle el Leader al cual pertenece el accountId, y crear los USER con el cual se loguee el nuevo player, cada usuaio tendrá como usuario y contraseña incial su DNI. para que luego aparezcan las partidas correspondientes que le asignó su Leader.
+* **TeamRestController**: Esta clase está encargada de retornar los llamados al path ```/api/teams/{accountId}```, Retornando el listado de teams para ese Leader.
+* **AccountService**: Esta clase está encargada de buscar al Leader con ese accountId.
+* **TeamService**: Esta clase está encargada buscar los Teams de ese Leader.
